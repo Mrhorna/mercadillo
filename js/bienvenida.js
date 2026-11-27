@@ -32,11 +32,13 @@ const cabecera = (sub) => `<img class="bv-ico" src="./icons/icon-192.png" alt=""
 export function mostrarInicio() {
   abrir(`${cabecera('Las compras de nuestro hogar, en familia.')}
     <section class="tarjeta">
-      <p class="parrafo"><b>¿Eres de la familia?</b> Abre el enlace que te enviaron por WhatsApp y listo.</p>
-      <p class="parrafo pista sola">Si abriste la app desde el ícono de la pantalla de inicio, copia ese enlace y pégalo aquí abajo.</p>
+      <p class="parrafo"><b>¿Te invitaron?</b> Abre el enlace que te mandaron por WhatsApp y listo.
+        Si abriste la app desde el ícono, copia ese enlace y pégalo abajo.</p>
+      <p class="parrafo"><b>¿Eres quien instala la app?</b> Pega abajo la URL de Google Apps Script
+        (la que termina en <b>/exec</b>). Después, desde Ajustes, invitas a la familia.</p>
     </section>
-    <label class="etq" for="bvUrl">Enlace de la familia</label>
-    <input class="campo" id="bvUrl" placeholder="Pega aquí el enlace" autocomplete="off" inputmode="url">
+    <label class="etq" for="bvUrl">Enlace de WhatsApp o URL de Apps Script</label>
+    <input class="campo" id="bvUrl" placeholder="https://…" autocomplete="off" inputmode="url">
     <p class="error" id="bvErrUrl" hidden></p>
     <button class="btn btn-azul btn-grande mt" data-act="bvConectar" id="bvBtnConectar">Conectar</button>
     <button class="link-chico centro" data-act="bvSoloAqui">Probar solo en este celular</button>`);
@@ -131,7 +133,7 @@ registrar({
     const inv = leerInvitacion(url.slice(url.indexOf('#')));
     if (inv) { unirse(inv); return; }
     if (!urlValida(url)) {
-      err.textContent = 'Ese no parece el enlace de la familia. Cópialo completo desde WhatsApp y pégalo de nuevo.';
+      err.textContent = 'Ese enlace no sirve aquí. Pega el enlace completo de WhatsApp o la URL de Apps Script que termina en /exec.';
       err.hidden = false;
       return;
     }
