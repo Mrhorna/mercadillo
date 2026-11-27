@@ -1,0 +1,607 @@
+{
+ "usuarios": [
+  {
+   "id": "u-luis",
+   "nombre": "Luis",
+   "rol": "admin",
+   "letra": "grande",
+   "orden": 1,
+   "actualizado": 1
+  },
+  {
+   "id": "u-ana",
+   "nombre": "Ana",
+   "rol": "usuario",
+   "letra": "grande",
+   "orden": 2,
+   "actualizado": 1
+  },
+  {
+   "id": "u-rosa",
+   "nombre": "Rosa",
+   "rol": "usuario",
+   "letra": "muygrande",
+   "orden": 3,
+   "actualizado": 1
+  }
+ ],
+ "categorias": [
+  {
+   "id": "c-abarrotes",
+   "nombre": "Abarrotes",
+   "icono": "🍚",
+   "orden": 1,
+   "actualizado": 1
+  },
+  {
+   "id": "c-lacteos",
+   "nombre": "Lácteos y huevos",
+   "icono": "🥚",
+   "orden": 2,
+   "actualizado": 1
+  },
+  {
+   "id": "c-carnes",
+   "nombre": "Carnes y pescado",
+   "icono": "🍗",
+   "orden": 3,
+   "actualizado": 1
+  },
+  {
+   "id": "c-verduras",
+   "nombre": "Frutas y verduras",
+   "icono": "🥬",
+   "orden": 4,
+   "actualizado": 1
+  },
+  {
+   "id": "c-panaderia",
+   "nombre": "Panadería",
+   "icono": "🍞",
+   "orden": 5,
+   "actualizado": 1
+  },
+  {
+   "id": "c-bebidas",
+   "nombre": "Bebidas",
+   "icono": "🧃",
+   "orden": 6,
+   "actualizado": 1
+  },
+  {
+   "id": "c-limpieza",
+   "nombre": "Limpieza",
+   "icono": "🧽",
+   "orden": 7,
+   "actualizado": 1
+  },
+  {
+   "id": "c-aseo",
+   "nombre": "Aseo personal",
+   "icono": "🧴",
+   "orden": 8,
+   "actualizado": 1
+  },
+  {
+   "id": "c-hogar",
+   "nombre": "Hogar",
+   "icono": "🏠",
+   "orden": 9,
+   "actualizado": 1
+  },
+  {
+   "id": "c-otros",
+   "nombre": "Otros",
+   "icono": "📦",
+   "orden": 11,
+   "actualizado": 1
+  },
+  {
+   "id": "c-mascotas",
+   "nombre": "Mascotas",
+   "icono": "🐱",
+   "orden": 10,
+   "actualizado": 1
+  }
+ ],
+ "productos": [
+  {
+   "id": "p-arroz",
+   "nombre": "Arroz",
+   "categoria_id": "c-abarrotes",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-azucar",
+   "nombre": "Azúcar",
+   "categoria_id": "c-abarrotes",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-aceite",
+   "nombre": "Aceite",
+   "categoria_id": "c-abarrotes",
+   "unidad": "botella",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-fideos",
+   "nombre": "Fideos",
+   "categoria_id": "c-abarrotes",
+   "unidad": "paquete",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-sal",
+   "nombre": "Sal",
+   "categoria_id": "c-abarrotes",
+   "unidad": "bolsa",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-lentejas",
+   "nombre": "Lentejas",
+   "categoria_id": "c-abarrotes",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-avena",
+   "nombre": "Avena",
+   "categoria_id": "c-abarrotes",
+   "unidad": "bolsa",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-atun",
+   "nombre": "Atún",
+   "categoria_id": "c-abarrotes",
+   "unidad": "lata",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-cafe",
+   "nombre": "Café",
+   "categoria_id": "c-abarrotes",
+   "unidad": "frasco",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-leche-evaporada",
+   "nombre": "Leche evaporada",
+   "categoria_id": "c-abarrotes",
+   "unidad": "lata",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-huevos",
+   "nombre": "Huevos",
+   "categoria_id": "c-lacteos",
+   "unidad": "unid.",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-leche",
+   "nombre": "Leche",
+   "categoria_id": "c-lacteos",
+   "unidad": "litro",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-yogurt",
+   "nombre": "Yogurt",
+   "categoria_id": "c-lacteos",
+   "unidad": "botella",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-queso-fresco",
+   "nombre": "Queso fresco",
+   "categoria_id": "c-lacteos",
+   "unidad": "unid.",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-mantequilla",
+   "nombre": "Mantequilla",
+   "categoria_id": "c-lacteos",
+   "unidad": "unid.",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-pollo",
+   "nombre": "Pollo",
+   "categoria_id": "c-carnes",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-carne-de-res",
+   "nombre": "Carne de res",
+   "categoria_id": "c-carnes",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-pescado",
+   "nombre": "Pescado",
+   "categoria_id": "c-carnes",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-cerdo",
+   "nombre": "Cerdo",
+   "categoria_id": "c-carnes",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-embutidos",
+   "nombre": "Embutidos",
+   "categoria_id": "c-carnes",
+   "unidad": "paquete",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-papa",
+   "nombre": "Papa",
+   "categoria_id": "c-verduras",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-cebolla",
+   "nombre": "Cebolla",
+   "categoria_id": "c-verduras",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-tomate",
+   "nombre": "Tomate",
+   "categoria_id": "c-verduras",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-ajos",
+   "nombre": "Ajos",
+   "categoria_id": "c-verduras",
+   "unidad": "bolsa",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-limon",
+   "nombre": "Limón",
+   "categoria_id": "c-verduras",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-zanahoria",
+   "nombre": "Zanahoria",
+   "categoria_id": "c-verduras",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-platano",
+   "nombre": "Plátano",
+   "categoria_id": "c-verduras",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-manzana",
+   "nombre": "Manzana",
+   "categoria_id": "c-verduras",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-palta",
+   "nombre": "Palta",
+   "categoria_id": "c-verduras",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-pan",
+   "nombre": "Pan",
+   "categoria_id": "c-panaderia",
+   "unidad": "bolsa",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-pan-de-molde",
+   "nombre": "Pan de molde",
+   "categoria_id": "c-panaderia",
+   "unidad": "paquete",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-agua-de-mesa",
+   "nombre": "Agua de mesa",
+   "categoria_id": "c-bebidas",
+   "unidad": "bidón",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-gaseosa",
+   "nombre": "Gaseosa",
+   "categoria_id": "c-bebidas",
+   "unidad": "botella",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-infusiones",
+   "nombre": "Infusiones",
+   "categoria_id": "c-bebidas",
+   "unidad": "caja",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-detergente",
+   "nombre": "Detergente",
+   "categoria_id": "c-limpieza",
+   "unidad": "bolsa",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-lejia",
+   "nombre": "Lejía",
+   "categoria_id": "c-limpieza",
+   "unidad": "botella",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-lavavajilla",
+   "nombre": "Lavavajilla",
+   "categoria_id": "c-limpieza",
+   "unidad": "unid.",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-esponjas",
+   "nombre": "Esponjas",
+   "categoria_id": "c-limpieza",
+   "unidad": "paquete",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-bolsas-de-basura",
+   "nombre": "Bolsas de basura",
+   "categoria_id": "c-limpieza",
+   "unidad": "paquete",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-desinfectante",
+   "nombre": "Desinfectante",
+   "categoria_id": "c-limpieza",
+   "unidad": "botella",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-suavizante",
+   "nombre": "Suavizante",
+   "categoria_id": "c-limpieza",
+   "unidad": "botella",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-papel-toalla",
+   "nombre": "Papel toalla",
+   "categoria_id": "c-limpieza",
+   "unidad": "paquete",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-papel-higienico",
+   "nombre": "Papel higiénico",
+   "categoria_id": "c-aseo",
+   "unidad": "paquete",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-jabon",
+   "nombre": "Jabón",
+   "categoria_id": "c-aseo",
+   "unidad": "unid.",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-champu",
+   "nombre": "Champú",
+   "categoria_id": "c-aseo",
+   "unidad": "botella",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-pasta-dental",
+   "nombre": "Pasta dental",
+   "categoria_id": "c-aseo",
+   "unidad": "unid.",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-desodorante",
+   "nombre": "Desodorante",
+   "categoria_id": "c-aseo",
+   "unidad": "unid.",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-balon-de-gas",
+   "nombre": "Balón de gas",
+   "categoria_id": "c-hogar",
+   "unidad": "balón",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-focos",
+   "nombre": "Focos",
+   "categoria_id": "c-hogar",
+   "unidad": "unid.",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-pilas",
+   "nombre": "Pilas",
+   "categoria_id": "c-hogar",
+   "unidad": "paquete",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-quinua",
+   "nombre": "Quinua",
+   "categoria_id": "c-abarrotes",
+   "unidad": "kg",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  },
+  {
+   "id": "p-comida-de-gato",
+   "nombre": "Comida de gato",
+   "categoria_id": "c-mascotas",
+   "unidad": "bolsa",
+   "frecuencia_dias": "",
+   "archivado": 0,
+   "actualizado": 1
+  }
+ ],
+ "lista": [
+  {
+   "id": "l-arroz",
+   "producto_id": "p-arroz",
+   "cantidad": 2,
+   "nota": "",
+   "agregado_por": "",
+   "agregado_en": 1,
+   "actualizado": 1
+  },
+  {
+   "id": "l-quinua",
+   "producto_id": "p-quinua",
+   "cantidad": 1,
+   "nota": "",
+   "agregado_por": "",
+   "agregado_en": 1,
+   "actualizado": 1
+  },
+  {
+   "id": "l-comida-de-gato",
+   "producto_id": "p-comida-de-gato",
+   "cantidad": 1,
+   "nota": "",
+   "agregado_por": "",
+   "agregado_en": 1,
+   "actualizado": 1
+  }
+ ],
+ "compras": []
+}

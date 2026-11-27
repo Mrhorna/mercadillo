@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es-PE" data-letra="grande">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mercadito del Hogar</title>
+  <meta name="description" content="Las compras de nuestro hogar, en familia: lista compartida, recordatorios y cuánto se gasta al mes.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Mercadito">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./css/app.css">
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <div id="app">
+    <header class="nav" id="nav">
+      <div class="nav-izq" id="navIzq"></div>
+      <div class="nav-titulo" id="navTitulo" aria-hidden="true"></div>
+      <div class="nav-der" id="navDer"></div>
+    </header>
+    <main id="vista"></main>
+  </div>
+  <nav class="tabbar" id="tabbar" aria-label="Secciones"></nav>
+  <div id="hojas"></div>
+  <div id="aviso" role="status" aria-live="polite"></div>
+  <div id="bienvenida" hidden></div>
+  <noscript><p style="padding:2rem;font-size:1.2rem">Activa JavaScript para usar Mercadito del Hogar.</p></noscript>
+</body>
+</html>
